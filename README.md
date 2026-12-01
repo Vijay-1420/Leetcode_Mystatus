@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1189-maximum-number-of-balloons) |
+| [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3110-score-of-a-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/3110-score-of-a-string) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0367-valid-perfect-square) |
+| [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2413-smallest-even-multiple) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2413-smallest-even-multiple) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -349,4 +352,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0743-network-delay-time) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 <!---LeetCode Topics End-->
