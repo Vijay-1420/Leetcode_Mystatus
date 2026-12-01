@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0349-intersection-of-two-arrays) |
 | [0739-daily-temperatures](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0867-transpose-matrix) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0290-word-pattern) |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0409-longest-palindrome) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [1189-maximum-number-of-balloons](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1189-maximum-number-of-balloons) |
 | [1748-sum-of-unique-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1748-sum-of-unique-elements) |
 ## Number Theory
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0191-number-of-1-bits) |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -174,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0389-find-the-difference) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0977-squares-of-a-sorted-array) |
@@ -340,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0743-network-delay-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Graph Theory
@@ -367,4 +373,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
