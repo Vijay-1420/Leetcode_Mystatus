@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
+| [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1971-find-if-path-exists-in-graph) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
+| [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0743-network-delay-time](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -224,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
 ## Two Pointers
 |  |
