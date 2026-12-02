@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0223-rectangle-area](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0292-nim-game) |
@@ -403,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
