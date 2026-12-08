@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0367-valid-perfect-square) |
+| [0458-poor-pigs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0458-poor-pigs) |
 | [0781-rabbits-in-forest](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0338-counting-bits) |
+| [0458-poor-pigs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0458-poor-pigs) |
 ## Linked List
 |  |
 | ------- |
@@ -439,4 +441,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0986-interval-list-intersections) |
+## Combinatorics
+|  |
+| ------- |
+| [0458-poor-pigs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0458-poor-pigs) |
 <!---LeetCode Topics End-->
