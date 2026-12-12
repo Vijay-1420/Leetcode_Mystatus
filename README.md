@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 | [1512-number-of-good-pairs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1512-number-of-good-pairs) |
+| [1518-water-bottles](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1518-water-bottles) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2413-smallest-even-multiple) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0867-transpose-matrix) |
+| [1518-water-bottles](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1518-water-bottles) |
 | [2295-replace-elements-in-an-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
