@@ -415,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0743-network-delay-time) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1971-find-if-path-exists-in-graph) |
 ## Shortest Path
 |  |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Geometry
 |  |
 | ------- |
