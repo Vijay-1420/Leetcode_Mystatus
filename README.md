@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1550-three-consecutive-odds](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1550-three-consecutive-odds) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1552-magnetic-force-between-two-balls) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
 | [1748-sum-of-unique-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1748-sum-of-unique-elements) |
 | [1901-find-a-peak-element-ii](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1901-find-a-peak-element-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0200-number-of-islands) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0743-network-delay-time) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1971-find-if-path-exists-in-graph) |
 ## Shortest Path
 |  |
@@ -479,4 +482,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1534-count-good-triplets) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
