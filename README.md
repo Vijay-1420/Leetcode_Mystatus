@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1710-maximum-units-on-a-truck](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1710-maximum-units-on-a-truck) |
 | [1748-sum-of-unique-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1748-sum-of-unique-elements) |
 | [1901-find-a-peak-element-ii](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1901-find-a-peak-element-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0409-longest-palindrome) |
 | [0781-rabbits-in-forest](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0781-rabbits-in-forest) |
 | [0969-pancake-sorting](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0969-pancake-sorting) |
+| [1710-maximum-units-on-a-truck](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1710-maximum-units-on-a-truck) |
 | [3457-eat-pizzas](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/3457-eat-pizzas) |
 ## Counting
 |  |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1552-magnetic-force-between-two-balls) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1710-maximum-units-on-a-truck](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1710-maximum-units-on-a-truck) |
 | [3457-eat-pizzas](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/3457-eat-pizzas) |
 | [3536-maximum-product-of-two-digits](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/3536-maximum-product-of-two-digits) |
 ## Backtracking
