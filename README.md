@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0349-intersection-of-two-arrays) |
 | [0643-maximum-average-subarray-i](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0739-daily-temperatures) |
 | [0781-rabbits-in-forest](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0781-rabbits-in-forest) |
 | [0867-transpose-matrix](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0867-transpose-matrix) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1518-water-bottles) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0394-decode-string) |
+| [0682-baseball-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0844-backspace-string-compare) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
