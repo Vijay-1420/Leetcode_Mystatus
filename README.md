@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0223-rectangle-area) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0278-first-bad-version) |
@@ -537,4 +539,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1584-min-cost-to-connect-all-points) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
