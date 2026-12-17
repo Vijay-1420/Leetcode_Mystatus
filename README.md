@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0771-jewels-and-stones) |
+| [0844-backspace-string-compare](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0844-backspace-string-compare) |
 | [1189-maximum-number-of-balloons](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1189-maximum-number-of-balloons) |
 | [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0067-add-binary) |
+| [0844-backspace-string-compare](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1518-water-bottles) |
 | [1603-design-parking-system](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1603-design-parking-system) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0844-backspace-string-compare) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0349-intersection-of-two-arrays) |
+| [0844-backspace-string-compare](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0844-backspace-string-compare) |
 | [0969-pancake-sorting](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0986-interval-list-intersections) |
