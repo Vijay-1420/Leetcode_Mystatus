@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0033-search-in-rotated-sorted-array) |
 | [0066-plus-one](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0088-merge-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0120-triangle) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0169-majority-element) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
@@ -448,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Design
 |  |
