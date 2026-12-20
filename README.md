@@ -461,12 +461,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1603-design-parking-system) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Heap (Priority Queue)
 |  |
@@ -559,4 +561,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0069-sqrtx) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
