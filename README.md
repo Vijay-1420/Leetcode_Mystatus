@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0349-intersection-of-two-arrays) |
+| [0622-design-circular-queue](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0739-daily-temperatures) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0206-reverse-linked-list) |
+| [0622-design-circular-queue](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0622-design-circular-queue) |
 ## Memoization
 |  |
 | ------- |
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1603-design-parking-system) |
 ## Queue
@@ -470,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/2073-time-needed-to-buy-tickets) |
