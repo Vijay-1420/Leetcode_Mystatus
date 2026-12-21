@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0224-basic-calculator) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0543-diameter-of-binary-tree) |
 ## Two Pointers
