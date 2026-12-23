@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0367-valid-perfect-square) |
+| [0390-elimination-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0390-elimination-game) |
 | [0458-poor-pigs](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0458-poor-pigs) |
 | [0781-rabbits-in-forest](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1447-simplified-fractions) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0234-palindrome-linked-list) |
+| [0390-elimination-game](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0390-elimination-game) |
 | [0394-decode-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0394-decode-string) |
 ## Divide and Conquer
 |  |
