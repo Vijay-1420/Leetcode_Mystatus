@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0033-search-in-rotated-sorted-array) |
 | [0066-plus-one](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0066-plus-one) |
+| [0079-word-search](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0118-pascals-triangle) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0067-add-binary](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0179-largest-number) |
 | [0224-basic-calculator](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0242-valid-anagram) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0052-n-queens-ii) |
+| [0079-word-search](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0079-word-search) |
 ## Tree
 |  |
 | ------- |
@@ -298,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0101-symmetric-tree) |
@@ -408,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0867-transpose-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1901-find-a-peak-element-ii) |
