@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1710-maximum-units-on-a-truck](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1710-maximum-units-on-a-truck) |
+| [1720-decode-xored-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1720-decode-xored-array) |
 | [1748-sum-of-unique-elements](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1748-sum-of-unique-elements) |
 | [1901-find-a-peak-element-ii](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1901-find-a-peak-element-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1720-decode-xored-array](https://github.com/Vijay-1420/Leetcode_Mystatus/tree/master/1720-decode-xored-array) |
 ## Simulation
 |  |
 | ------- |
